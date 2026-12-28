@@ -1,6 +1,6 @@
 # AIOM Menu 4.2.0
 
-A mod menu for Gorilla Tag on PC. Private: only for me and my friends.
+A black and purple mod menu for Gorilla Tag on PC.
 
 ![The menu](menu.png)
 
@@ -41,3 +41,5 @@ All of it is in **Fun stuff**.
 - **Duel:** point your wand at a friend and hold grip. First to win two rounds.
 
 This version is tested on a PC with a pretend player, not much in the real game yet.
+
+Fan made. Not made by or connected to Another Axiom, the makers of Gorilla Tag.
