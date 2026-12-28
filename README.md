@@ -1,4 +1,4 @@
-# AIOM Menu 4.0.1
+# AIOM Menu 4.2.0
 
 A mod menu for Gorilla Tag on PC. Private: only for me and my friends.
 
@@ -12,7 +12,21 @@ A mod menu for Gorilla Tag on PC. Private: only for me and my friends.
 4. Put it in `Gorilla Tag/BepInEx/plugins`. If you have an old `ModMenu.dll` there, delete it.
 5. Start the game. Most things only work in modded lobbies.
 
-Everybody needs version 4.0.0 or newer to see each other's new things.
+**Everybody needs version 4.2.0.** With an older version you see each other in the wrong places in space.
+
+## New in 4.2.0
+
+![The gigantic Earth](earth.png)
+
+- **Gigantic Earth:** 3.6 times wider, with about 13 times more ground. The higher you are, the faster you fly.
+- **Bigger cities:** the buildings in City and Metropolis are 3 times bigger, with more streets around them.
+- **Bigger moon**, and it is farther away.
+
+## New in 4.1.0
+
+- **Real clouds:** you fly up through thick clouds, come out above them and leave the air behind you.
+- **Real cities:** City and Metropolis have houses, streets, cars and lights.
+- **Real space:** the sky of the game is gone when you are up there.
 
 ## New in 4.0.0
 
