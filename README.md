@@ -1,4 +1,4 @@
-# AIOM Menu 4.9.0
+# AIOM Menu 6.4.0
 
 A black and purple mod menu for Gorilla Tag on PC.
 
@@ -12,7 +12,42 @@ A black and purple mod menu for Gorilla Tag on PC.
 4. Put it in `Gorilla Tag/BepInEx/plugins`. If you have an old `ModMenu.dll` there, delete it.
 5. Start the game. Most things only work in modded lobbies.
 
-**Everybody needs version 4.9.0.** The UFO can only pick up players who have it too.
+**Friends need version 6.4.0 too.** Older versions can't see the new things.
+
+## New in 6.1.0 to 6.4.0: the Incursion
+
+![The Incursion](incursion.png)
+
+Sandbox > Incursion > Call the other Earth. A second Earth comes down on yours. It takes about 8 minutes, or about 1 minute with Faster.
+
+- **All 11 maps:** the map you are in hangs upside down above you, in red, with its own land around it.
+- **Breaking ceilings:** in Caves, Critters, Hoverboard and City the ceiling breaks in. Crystals fall in Caves, glass in Critters and City, metal plates in Hoverboard.
+- **Jump over:** when it hangs right above you, climb high and jump. Gravity flips and you stand on the other Earth. Under a ceiling, jump right below the hole.
+- **Lifeboat:** pull its red lever and watch the crash from space.
+- **The crash:** everything turns white and you wake up in the ruins. Press Go home and the map is whole again.
+- **Does it lag?** Set "How fine" to Low.
+
+## New in 6.0.0: pocket planet and invention table
+
+![Pocket planet and invention table](planet-and-table.png)
+
+- **Pocket planet:** your own small planet with air, clouds and water. Shrink onto it, pull up mountains, dig lakes, place houses and animals. You choose if friends may build too.
+- **Invention table:** put two things on the plates and press the red button. The book on the right shows 25 special recipes, and every other pair makes something too.
+
+## New in 5.9.0: the time machine
+
+![The time machine](time-machine.png)
+
+Sandbox > Time machine. Travel with the ring gate, the pod or the watch. Feed and ride creatures in the past, and change what the future looks like.
+
+## New in 5.0.0 to 5.8.0
+
+- **The Long Dream:** Fun stuff > Geek > More powers. A dream with its own story and two endings.
+- **New Year fireworks**, better sun rays and fog, and a switch that removes all fog.
+- **Anime powers:** more than 50, in Fun stuff > Geek.
+- **Monster and Monster Lab:** be a monster, or build your own from 18 parts. This one has cartoon gore.
+- **UFO:** a map in the cockpit, an autopilot, and it can crash into every map.
+- **Giant against tiny** and **Ghost race** in Minigames, **Tiny world**, **Black hole**, **Volcano** and a **Gravity gun**.
 
 ## New in 4.9.0: the UFO
 
@@ -89,6 +124,6 @@ All of it is in **Fun stuff**.
 - **Magic wands:** hold the trigger, draw a shape, let go, then swing.
 - **Duel:** point your wand at a friend and hold grip. First to win two rounds.
 
-This version is tested on a PC with a pretend player, not much in the real game yet.
+This version is tested on a PC with a pretend player. The newest parts are not tested much in the real game, in VR or with friends yet.
 
 Fan made. Not made by or connected to Another Axiom, the makers of Gorilla Tag.
