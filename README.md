@@ -1,4 +1,4 @@
-# AIOM Menu 6.4.0
+# AIOM Menu 7.0.0
 
 A black and purple mod menu for Gorilla Tag on PC.
 
@@ -12,7 +12,44 @@ A black and purple mod menu for Gorilla Tag on PC.
 4. Put it in `Gorilla Tag/BepInEx/plugins`. If you have an old `ModMenu.dll` there, delete it.
 5. Start the game. Most things only work in modded lobbies.
 
-**Friends need version 6.4.0 too.** Older versions can't see the new things.
+**Friends need version 7.0.0 too.** Older versions can't see the new things.
+
+## New in 7.0.0: three new worlds
+
+All three are in **Sandbox**.
+
+### Moon crash
+
+![Moon crash](moon-crash.png)
+
+Press Make the Moon fall. It takes 2.5 minutes, or about 30 seconds with Faster.
+
+- **Save the Moon:** hit the red rocket buttons around you, alone or with friends.
+- **If it breaks:** surf giant waves and climb the floating pieces of the Moon. After one last huge wave, the pieces make a ring around the Earth.
+- **Controls:** the left stick steers your board, and the right stick up jumps.
+
+### Deep sea
+
+![Deep sea](deep-sea.png)
+
+Press Dive down. It is dark and a bit creepy down there.
+
+- **Submarine:** the left stick drives and turns, the right stick goes up and down. Press your hand on cracks to close them.
+- **Swim out:** hold A or X to leave the submarine and to get back in. Watch your air.
+- **Treasure:** there are 6 chests in the sunken city. After 4 of them the creature wakes up and chases you to the top.
+
+### Inside a gorilla
+
+![Inside a gorilla](inside-a-gorilla.png)
+
+Press Call the giant in Forest, then fly in through its nose. You can also ask a friend, who has to say yes first.
+
+- **Places:** nose, lungs, heart, blood slide, stomach, liver and kidneys, guts and brain.
+- **Germs:** the left stick flies where you look, and the trigger shoots.
+- **Brain buttons:** press one and watch what the gorilla does.
+- **Doors:** the glowing rings are doors, and the green ones lead outside.
+
+**Not tested yet in 7.0.0:** playing these with real friends, VR, and the Moon crash on 8 of the 11 maps. It was tested in Forest, Beach and Caves with a pretend player. The blood slide and the submarine turn your view, so stop if you feel sick.
 
 ## New in 6.1.0 to 6.4.0: the Incursion
 
